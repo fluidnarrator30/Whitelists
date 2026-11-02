@@ -15,14 +15,6 @@
             },
             "Attackable": false,
             "Level": 3
-        },
-        "1502992795013742633": {
-            "Hashes": [
-                "7a28f3d5079027658d06f7e590f195e469a6aa26e313ef7991a4ab53180cb54016feabae3b0205292f23ee7cc0f8503cdb8271013fa2b5fadac2729aa3dbe204"
-            ],
-            "Tag": "",
-            "Attackable": false,
-            "Level": 1
         }
     }
 }
